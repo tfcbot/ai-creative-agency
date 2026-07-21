@@ -14,6 +14,12 @@ The full pipeline for cloning a winning ad end-to-end — fetch reference, extra
 - They don't want to film, edit in a timeline, or stitch separate voice generations on top — one image-to-video call should produce the whole piece
 - The reference is a public URL (Meta Ad Library / TikTok / Instagram / YouTube) or a local MP4 they can point to
 
+Not this skill: if the user wants a single TikTok's *motion* recreated on a
+different character (same moves, same sound, new face) rather than a
+reference ad's pacing/shot structure rebuilt for a different product, use the
+sibling skill `vidjutsu-clone` instead — it drives only the VidJutsu API
+(no WaveSpeed/Gemini keys) end to end from a TikTok URL.
+
 ## Required environment variables
 
 - `WAVESPEED_API_KEY` — required. Used for both Nano Banana 2 (product image) and Seedance 2.0 (video).
