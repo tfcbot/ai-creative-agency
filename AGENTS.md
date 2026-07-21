@@ -10,6 +10,7 @@ end-to-end workflow that ships a finished output.
 | Slash command | What it ships |
 |---|---|
 | `/clone-ad` | 15-second AI clone of a reference ad for your own product. Reference fetched (Scrape Creators) or local MP4, analyzed (Gemini), shot list rewritten for the product, generated (Wavespeed Nano Banana 2 + Seedance 2.0), verified against the reference's shot density. |
+| `/vidjutsu-clone` | A TikTok's motion recreated on a new character. Downloaded, cloneability-checked, character + starting image generated, motion cloned (Kling default, Seedance option), polled to a finished video URL — all via the VidJutsu API only, no provider keys held by the caller. |
 | `/generate-carousel` | 3–10 slide Instagram carousel. Niche research, format pattern detection, slide JSON specs, single-pass image generation (Wavespeed gpt-image-2) with typography baked in, caption draft, publish or save as drafts (Zernio). |
 | `/newsjack-carousel` | 6–8 slide reaction/announcement carousel from any social post URL. Scrape Creators pulls the topic post (video / reel / carousel / image), Gemini analyzes what's being announced, slides written in the user's brand voice with optional 2nd-URL format clone, generated via Wavespeed gpt-image-2, hosted on VidJutsu CDN, published via Zernio. |
 | `/wide-cam-podcast` | ~60-second wide-cam two-host AI podcast clip. Characters and set defined as JSON, starting frames generated (Wavespeed gpt-image-2 or Nano Banana 2), clips generated (Seedance 2.0), optional VidJutsu compliance scan, fine-print disclaimer burn. |

@@ -117,6 +117,7 @@ commands in the current session.
 ### Production
 
 - [`/clone-ad`](clone-ad/SKILL.md) — 15s AI clone of a reference ad for your product
+- [`/vidjutsu-clone`](vidjutsu-clone/SKILL.md) — clone a TikTok's motion onto a new character, driving only the VidJutsu API (no provider keys)
 - [`/generate-video`](generate-video/SKILL.md) — one AI video from an idea (Seedance 2.0 / Kling 3.0 / Sora 2)
 - [`/generate-image`](generate-image/SKILL.md) — one AI image from an idea (Nano Banana 2 / GPT-Image 2)
 - [`/hyperreal-image`](hyperreal-image/SKILL.md) — photorealistic image that doesn't read as AI (Nano Banana 2 with skin/eyes/hair micro-rules + standard negative prompt)
